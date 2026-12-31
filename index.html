@@ -4,157 +4,253 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hentony Almeida — Desenvolvedor Full Stack em formação</title>
-  <meta name="description" content="Portfólio de Hentony Almeida, desenvolvedor Full Stack em formação: projetos SONORA, ASTER e Hub Fábricas, formação em Redes de Computadores e certificações.">
+  <meta name="description" content="Portfólio de Hentony Almeida, desenvolvedor Full Stack em formação: projetos SONORA, ASTER, LIFE, VERBUM e AFTERCODE, formação e certificações.">
   <meta name="theme-color" content="#f4f1ea">
+  <link rel="canonical" href="https://hentony.duckdns.org/">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hentony.duckdns.org/">
   <meta property="og:title" content="Hentony Almeida — Desenvolvedor Full Stack em formação">
-  <meta property="og:description" content="Aplicações modernas que unem design, performance e experiência do usuário.">
-  <meta property="og:image" content="assets/img/sonora-home.webp">
+  <meta property="og:description" content="Projetos SONORA, ASTER, LIFE, VERBUM e AFTERCODE.">
+  <meta property="og:image" content="https://hentony.duckdns.org/assets/img/compartilhar.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
-  <link rel="stylesheet" href="style.css">
-  <script src="i18n.js"></script>
+  <link rel="preload" href="assets/fonts/big-shoulders-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="i18n.js?v=2"></script>
 </head>
-<body class="i18n-pending">
+<body>
   <a class="skip" href="#sobre" data-i18n="skip">Pular para o conteúdo</a>
 
-  <!-- ================= HERO ================= -->
-  <header class="topbar" id="topbar">
-    <a class="topbar__brand" href="#home">HENTONY<span>.</span></a>
-    <nav class="topbar__nav" id="sideNav" aria-label="Principal">
-      <a href="#home" data-i18n="nav.home">Home</a>
-      <a href="#sobre" data-i18n="side.about">Sobre mim</a>
-      <a href="#competencias" data-i18n="side.skills">Competências</a>
-      <a href="#projetos" data-i18n="side.projects">Projetos</a>
-      <a href="#certificacoes" data-i18n="side.certs">Certificações</a>
-      <a href="#contato" data-i18n="side.contact">Contato</a>
+  <header class="topbar">
+    <a class="topbar__brand" href="#home">HENTONY<span class="ponto">.</span></a>
+    <nav class="topbar__nav" id="menu" aria-label="Principal">
+      <a href="#sobre" data-i18n="nav.about">Sobre mim</a>
+      <a href="#competencias" data-i18n="nav.skills">Competências</a>
+      <a href="#projetos" data-i18n="nav.projects">Projetos</a>
+      <a href="#certificacoes" data-i18n="nav.certs">Certificações</a>
+      <a href="#contato" data-i18n="nav.contact">Contato</a>
     </nav>
-    <button class="lang" type="button" data-lang-switch aria-label="Mudar idioma / Change language">
-      <span data-lang="pt">PT</span><span data-lang="en">EN</span>
-    </button>
-    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="sideNav"><span></span><span></span><span></span></button>
+    <button class="lang" type="button" data-lang-switch aria-label="Mudar idioma / Change language"><span data-lang="pt" class="is-active">PT</span><span data-lang="en">EN</span></button>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   </header>
-  <div class="scrim" id="scrim"></div>
 
-  <section class="hero" id="home">
-    <h1 class="hero__name" aria-label="Hentony Almeida"><span aria-hidden="true">HENTONY</span></h1>
-    <img class="hero__photo" src="assets/img/portrait.webp" width="832" height="1024"
-         alt="Retrato em pixel art de Hentony Almeida" data-i18n-attr="alt:hero.alt" fetchpriority="high">
-
-    <p class="hero__tagline" data-i18n-html="hero.tagline">Construindo<br>Experiências Digitais<br>Modernas.</p>
-    <p class="hero__sub" data-i18n="hero.sub">Desenvolvedor Full Stack em formação, de Campo Grande (MS), em busca da primeira oportunidade na área.</p>
-  </section>
-
-  <!-- ================= SIDEBAR + CONTEÚDO ================= -->
-  <div class="layout">
-    <main class="content">
-
-      <!-- SOBRE -->
-      <section class="sec" id="sobre" aria-labelledby="h-sobre">
-        <p class="eyebrow" data-i18n="about.eyebrow">MINHA JORNADA</p>
-        <h2 id="h-sobre"><span data-i18n="about.t1">Sobre mim</span> <em data-i18n="about.t2">&</em> <span data-i18n="about.t3">minha jornada</span></h2>
-        <div class="two">
-          <div>
-            <p data-i18n="about.p1">Sou Hentony Almeida, desenvolvedor Full Stack em formação, com foco na criação de aplicações web que combinam funcionalidade, design e experiência do usuário.</p>
-            <p data-i18n="about.p2">Minha trajetória na programação começou em 2023, no Senac Hub Academy, em Campo Grande (MS). Após um período dedicado a explorar outras áreas e aprofundar meu interesse por design, retomei meus estudos em 2026 com foco no desenvolvimento de projetos próprios, no aprimoramento das minhas habilidades técnicas e na busca pela minha primeira oportunidade profissional como desenvolvedor.</p>
-          </div>
-          <aside class="hl">
-            <p class="hl__k" data-i18n="about.hlk">DESENVOLVEDOR FULL STACK EM FORMAÇÃO</p>
-            <p data-i18n="about.hlv">Cada projeto é uma oportunidade de aprender novas tecnologias, resolver problemas reais e evoluir como profissional. Tenho também uma base de infraestrutura, com formação em Redes de Computadores, para entender como as aplicações funcionam por trás da tela.</p>
-          </aside>
-        </div>
-
-        <h3 class="sub"><span data-i18n="journey.h1">Construindo</span> <em data-i18n="journey.h2">minha</em> <span data-i18n="journey.h3">jornada</span></h3>
-        <ol class="jgrid">
-          <li class="jcard"><div class="jcard__top"><span class="ibox"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5zM6 11v5c0 1 3 3 6 3s6-2 6-3v-5"/></svg></span><span class="pill">2023</span></div><h4 data-i18n="journey.t1">Desenvolvimento de Sistemas</h4><p class="jcard__org" data-i18n="journey.o1">Senac Hub Academy</p><p data-i18n="journey.d1">Primeiro contato com a programação, em Campo Grande (MS). No mesmo ano, Python Essentials 1 e Cybersecurity Essentials pela Cisco.</p><p class="jcard__tag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg><span data-i18n="journey.g1">Início da carreira</span></p></li>
-          <li class="jcard"><div class="jcard__top"><span class="ibox"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></span><span class="pill">2024</span></div><h4 data-i18n="journey.t2">Projeto Hub Fábricas</h4><p class="jcard__org" data-i18n="journey.o2">Senac Hub Academy</p><p data-i18n="journey.d2">Conclusão do curso com a entrega do Hub Fábricas, sistema web em PHP e MySQL.</p><p class="jcard__tag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg><span data-i18n="journey.g2">Projeto de conclusão</span></p></li>
-          <li class="jcard"><div class="jcard__top"><span class="ibox"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v5M12 12l-6 5M12 12l6 5"/></svg></span><span class="pill">2023 – 2025</span></div><h4 data-i18n="journey.t3">Redes de Computadores</h4><p class="jcard__org" data-i18n="journey.o3">Estácio</p><p data-i18n="journey.d3">Tecnólogo concluído em 03/07/2025, com certificação intermediária em Administração de Redes.</p><p class="jcard__tag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg><span data-i18n="journey.g3">Formação superior</span></p></li>
-          <li class="jcard"><div class="jcard__top"><span class="ibox"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg></span><span class="pill">2026</span></div><h4 data-i18n="journey.t4">De volta, com foco total</h4><p class="jcard__org" data-i18n="journey.o4">Projetos próprios</p><p data-i18n="journey.d4">Criação do SONORA e do ASTER e estudo de novas tecnologias, em busca de uma oportunidade na área.</p><p class="jcard__tag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg><span data-i18n="journey.g4">Em andamento</span></p></li>
-        </ol>
-      </section>
-
-      <!-- COMPETÊNCIAS -->
-      <section class="sec" id="competencias" aria-labelledby="h-comp">
-        <div class="skillcols">
-          <div>
-            <h2 id="h-comp"><em data-i18n="skills.h1">Habilidades</em> <span data-i18n="skills.h2">técnicas</span></h2>
-            <p class="muted small" data-i18n="skills.intro">As barras mostram meu nível atual de uso, não uma nota: o que já apliquei em projetos e o que ainda estou aprendendo.</p>
-            <ul class="bars">
-              <li class="bar" style="--w:85%"><div class="bar__h"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg><span>HTML e CSS</span><em data-i18n="skills.l1">Uso em projetos</em></div><div class="bar__t"><i></i></div></li>
-              <li class="bar" style="--w:78%"><div class="bar__h"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg><span>JavaScript</span><em data-i18n="skills.l1">Uso em projetos</em></div><div class="bar__t"><i></i></div></li>
-              <li class="bar" style="--w:62%"><div class="bar__h"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg><span>Node.js e Express</span><em data-i18n="skills.l1">Uso em projetos</em></div><div class="bar__t"><i></i></div></li>
-              <li class="bar" style="--w:62%"><div class="bar__h"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg><span>PHP e MySQL</span><em data-i18n="skills.l1">Uso em projetos</em></div><div class="bar__t"><i></i></div></li>
-              <li class="bar" style="--w:58%"><div class="bar__h"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg><span>Python</span><em data-i18n="skills.l2">Em evolução</em></div><div class="bar__t"><i></i></div></li>
-              <li class="bar" style="--w:50%"><div class="bar__h"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg><span>React</span><em data-i18n="skills.l2">Em evolução</em></div><div class="bar__t"><i></i></div></li>
-            </ul>
-          </div>
-          <div>
-            <h2><span data-i18n="tools.h1">Ferramentas</span> <em data-i18n="tools.h2">e</em> <em data-i18n="tools.h3">Tecnologia</em></h2>
-            <ul class="toolgrid">
-              <li><span class="ibox"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="9" r="2"/><path d="M6 8v8M18 11c0 4-6 3-12 5"/></svg></span><span>Git e GitHub</span></li><li><span class="ibox"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3 3 7 3s7-1.3 7-3"/></svg></span><span>PostgreSQL</span></li><li><span class="ibox"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3 3 7 3s7-1.3 7-3"/></svg></span><span>MySQL</span></li><li><span class="ibox"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12v9M12 12 4 7.5"/></svg></span><span>Express</span></li>
-              <li><span class="ibox"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg></span><span>Vite</span></li><li><span class="ibox"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg></span><span>Bootstrap</span></li><li><span class="ibox"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16v-5M12 16V8M16 16v-3"/></svg></span><span>Chart.js</span></li><li><span class="ibox"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/></svg></span><span>Stripe (teste)</span></li>
-            </ul>
+  <main>
+    <!-- ================= ABERTURA ================= -->
+    <section class="hero" id="home">
+      <div class="hero__in">
+        <div class="hero__stage">
+          <svg class="sol hero__sun" viewBox="0 0 400 384" aria-hidden="true"><rect style="--i:0" x="152" y="0" width="96" height="16.5"/><rect style="--i:1" x="104" y="16" width="192" height="16.5"/><rect style="--i:2" x="88" y="32" width="224" height="16.5"/><rect style="--i:3" x="72" y="48" width="256" height="16.5"/><rect style="--i:4" x="56" y="64" width="288" height="16.5"/><rect style="--i:5" x="40" y="80" width="320" height="16.5"/><rect style="--i:6" x="24" y="96" width="352" height="16.5"/><rect style="--i:7" x="24" y="112" width="352" height="16.5"/><rect style="--i:8" x="24" y="128" width="352" height="16.5"/><rect style="--i:9" x="8" y="144" width="384" height="16.5"/><rect style="--i:10" x="8" y="160" width="384" height="16.5"/><rect style="--i:11" x="8" y="176" width="384" height="16.5"/><rect style="--i:12" x="8" y="192" width="384" height="16.5"/><rect style="--i:13" x="8" y="208" width="384" height="16.0"/><rect style="--i:14" x="8" y="224" width="384" height="15.1"/><rect style="--i:15" x="24" y="240" width="352" height="14.1"/><rect style="--i:16" x="24" y="256" width="352" height="13.2"/><rect style="--i:17" x="24" y="272" width="352" height="12.2"/><rect style="--i:18" x="40" y="288" width="320" height="11.2"/><rect style="--i:19" x="56" y="304" width="288" height="10.3"/><rect style="--i:20" x="72" y="320" width="256" height="9.4"/><rect style="--i:21" x="88" y="336" width="224" height="8.4"/><rect style="--i:22" x="104" y="352" width="192" height="7.5"/><rect style="--i:23" x="152" y="368" width="96" height="6.5"/></svg>
+          <h1 class="hero__name" aria-label="Hentony Almeida"><span aria-hidden="true" style="--i:0">H</span><span aria-hidden="true" style="--i:1">E</span><span aria-hidden="true" style="--i:2">N</span><span aria-hidden="true" style="--i:3">T</span><span aria-hidden="true" style="--i:4">O</span><span aria-hidden="true" style="--i:5">N</span><span aria-hidden="true" style="--i:6">Y</span></h1>
+          <div class="hero__photo">
+            <img id="retrato" src="assets/img/portrait.webp" width="832" height="1024" fetchpriority="high" alt="Retrato em pixel art de Hentony Almeida, de óculos e jaqueta preta" data-i18n-attr="alt:hero.alt">
+            <canvas id="pixels" width="1152" height="1344" aria-hidden="true"></canvas>
           </div>
         </div>
-      </section>
-
-      <!-- PROJETOS -->
-      <section class="sec" id="projetos" aria-labelledby="h-proj">
-        <h2 id="h-proj"><span data-i18n="projects.h1">Projetos</span><em>.</em></h2>
-        <div class="pshow">
-          <ul class="plist">
-            <li><button type="button" class="pitem is-active" data-p="0" aria-controls="ps0">SONORA®</button></li>
-            <li><button type="button" class="pitem" data-p="1" aria-controls="ps1">ASTER</button></li>
-            <li><button type="button" class="pitem" data-p="2" aria-controls="ps2">SENAC Hub Fábricas</button></li>
-          </ul>
-          <div class="pstage">
-            <figure class="pslide is-active" id="ps0" data-p="0">
-              <img src="assets/img/sonora-home.webp" width="1400" height="700" alt="Página inicial do SONORA" data-i18n-attr="alt:projects.sonora.alt1">
-              <figcaption class="pcard"><p class="pcard__k" data-i18n="projects.sonora.k">Projeto em destaque · 2026</p><p data-i18n="p.sonora.d">Loja virtual full stack de áudio, com catálogo, carrinho, checkout e painel administrativo, em português e inglês. Pagamento com Stripe em modo de teste; ainda não publicada.</p><ul class="ptags"><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>WebGL</li><li>Stripe (test)</li></ul><a class="pcard__link" href="https://github.com/tonyhento/sonora" target="_blank" rel="noopener noreferrer" data-i18n="projects.repo">Ver código no GitHub ↗</a></figcaption>
-            </figure>
-            <figure class="pslide" id="ps1" data-p="1">
-              <div class="art art--aster" role="img" aria-label="ASTER" data-i18n-attr="aria-label:projects.aster.alt"><span>aster</span></div>
-              <figcaption class="pcard"><p class="pcard__k" data-i18n="projects.aster.k">Rede social · estudo</p><p data-i18n="p.aster.d">Rede social com feed, postagens, perfis e envio de avatar. Roda localmente e é um projeto de aprendizado.</p><ul class="ptags"><li>React 19</li><li>Vite</li><li>PHP</li><li>PostgreSQL</li></ul></figcaption>
-            </figure>
-            <figure class="pslide" id="ps2" data-p="2">
-              <img src="assets/img/hub-fabricas.webp" width="1200" height="615" loading="lazy" alt="Página inicial do site Hub Fábricas" data-i18n-attr="alt:projects.hub.alt">
-              <figcaption class="pcard"><p class="pcard__k" data-i18n="projects.hub.k">Projeto de conclusão · 2024</p><p data-i18n="p.hub.d">Sistema web do curso de Desenvolvimento de Sistemas do Senac Hub Academy, com área administrativa, gráficos e PDF. Repositório privado.</p><ul class="ptags"><li>PHP</li><li>MySQL</li><li>Bootstrap</li><li>Chart.js</li></ul></figcaption>
-            </figure>
-          </div>
+        <p class="hero__tagline" data-i18n-html="hero.tagline">Construindo<br>Experiências Digitais<br>Modernas.</p>
+        <div class="hero__side">
+          <p data-i18n="hero.sub">Desenvolvedor Full Stack em formação, de Campo Grande (MS), em busca da primeira oportunidade na área.</p>
+          <a class="btn" href="#projetos" data-i18n="hero.btn">Ver projetos</a>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- CERTIFICAÇÕES -->
-      <section class="sec" id="certificacoes" aria-labelledby="h-cert">
-        <p class="eyebrow" data-i18n="certs.eyebrow">FORMAÇÃO</p>
-        <h2 id="h-cert"><em data-i18n="certs.h1">Certificações</em> <span data-i18n="certs.h2">e formação</span></h2>
-        <ol class="certs">
-          <li><span>01</span><div><h3 data-i18n="certs.c1">Tecnólogo em Redes de Computadores</h3><p data-i18n="certs.c1d">Estácio · concluído em 03/07/2025</p></div></li>
-          <li><span>02</span><div><h3 data-i18n="certs.c2">Certificação intermediária em Administração de Redes</h3><p data-i18n="certs.c2d">Estácio · 320 h · 04/07/2025</p></div></li>
-          <li><span>03</span><div><h3>Python Essentials 1</h3><p data-i18n="certs.c3d">Cisco Networking Academy, via Senac MS · 17/05/2023</p></div></li>
-          <li><span>04</span><div><h3>Cybersecurity Essentials</h3><p data-i18n="certs.c4d">Cisco Networking Academy · 02/10/2023</p></div></li>
-          <li><span>05</span><div><h3>Computer Hardware Basics</h3><p data-i18n="certs.c5d">Cisco Networking Academy · 26/04/2026</p></div></li>
-          <li><span>06</span><div><h3>IT Customer Support Basics</h3><p data-i18n="certs.c6d">Cisco Networking Academy · 26/04/2026</p></div></li>
-        </ol>
-      </section>
+    <!-- ================= SOBRE MIM ================= -->
+    <section class="sec sec--sobre" id="sobre">
+      <h2 class="h2" data-i18n="about.h">Sobre mim e minha jornada</h2>
+      <div class="sobre">
+        <p class="sobre__lead" data-i18n="about.p1">Sou Hentony Almeida, desenvolvedor Full Stack em formação, com foco na criação de aplicações web que combinam funcionalidade, design e experiência do usuário.</p>
+        <div class="sobre__txt">
+          <p data-i18n="about.p2">Após um período dedicado a explorar outras áreas e aprofundar meu interesse por design, retomei meus estudos em 2026 com foco em projetos próprios e na busca pela minha primeira oportunidade como desenvolvedor.</p>
+          <p data-i18n="about.p3">Tenho também uma base de infraestrutura, com formação em Redes de Computadores, para entender como as aplicações funcionam por trás da tela.</p>
+        </div>
+      </div>
+      <ol class="anos">
+          <li class="ano">
+            <p class="ano__n">2023</p>
+            <span class="ano__l" aria-hidden="true"></span>
+            <h3 data-i18n="ano1.t">Desenvolvimento de Sistemas</h3>
+            <p class="ano__o" data-i18n="ano1.o">Senac Hub Academy</p>
+            <p class="ano__d" data-i18n="ano1.d">Primeiro contato com a programação, em Campo Grande (MS). No mesmo ano, Python Essentials 1 e Cybersecurity Essentials pela Cisco.</p>
+          </li>
+          <li class="ano">
+            <p class="ano__n">2024</p>
+            <span class="ano__l" aria-hidden="true"></span>
+            <h3 data-i18n="ano2.t">Projeto Hub Fábricas</h3>
+            <p class="ano__o" data-i18n="ano2.o">Senac Hub Academy</p>
+            <p class="ano__d" data-i18n="ano2.d">Conclusão do curso com a entrega do Hub Fábricas, sistema web em PHP e MySQL.</p>
+          </li>
+          <li class="ano">
+            <p class="ano__n">2025</p>
+            <span class="ano__l" aria-hidden="true"></span>
+            <h3 data-i18n="ano3.t">Redes de Computadores</h3>
+            <p class="ano__o" data-i18n="ano3.o">Estácio, 2023 a 2025</p>
+            <p class="ano__d" data-i18n="ano3.d">Tecnólogo concluído em 03/07/2025, com certificação intermediária em Administração de Redes.</p>
+          </li>
+          <li class="ano ano--agora">
+            <p class="ano__n">2026</p>
+            <span class="ano__l" aria-hidden="true"></span>
+            <h3 data-i18n="ano4.t">De volta, com foco total</h3>
+            <p class="ano__o" data-i18n="ano4.o">Projetos próprios</p>
+            <p class="ano__d" data-i18n="ano4.d">SONORA, ASTER, LIFE, VERBUM e AFTERCODE no ar, em busca de uma oportunidade na área.</p>
+          </li>
+      </ol>
+    </section>
 
-      <!-- CONTATO -->
-      <section class="sec sec--contact" id="contato" aria-labelledby="h-cont">
-        <h2 id="h-cont" class="center"><span data-i18n="contact.h1">Vamos conversar</span><em>.</em></h2>
-        <span class="uline" aria-hidden="true"></span>
-        <p class="clead" data-i18n="contact.lead">Estou aberto a oportunidades como desenvolvedor Full Stack júnior. O melhor caminho é pelo LinkedIn ou pelo GitHub.</p>
-        <ul class="cinfo">
-          <li><a class="clink" href="https://www.linkedin.com/in/hentony-almeida" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span>LinkedIn</span></a></li>
-          <li><a class="clink" href="https://github.com/tonyhento" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.4 3.4 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.4 5.4 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.4 13.4 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.4 5.4 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.4 3.4 0 0 0 9 18.13V22"/></svg><span>GitHub</span></a></li>
+    <!-- ================= COMPETÊNCIAS =================
+         data-projetos: projetos que acendem ao escolher a tecnologia -->
+    <section class="sec" id="competencias">
+      <div class="comp__top">
+        <h2 class="h2" data-i18n="skills.h">Competências</h2>
+        <p data-i18n="skills.p">Escolha uma tecnologia e veja em quais projetos ela foi usada.</p>
+      </div>
+      <div class="comp">
+        <ul class="techs">
+          <li><button class="tech" type="button" aria-pressed="false" data-projetos="sonora aster life aftercode hub" data-nota="Uso em projetos." data-i18n-attr="data-nota:nota.htmlecss" data-i18n="tech.htmlecss">HTML e CSS</button></li>
+          <li><button class="tech" type="button" aria-pressed="false" data-projetos="sonora aster aftercode" data-nota="Uso em projetos." data-i18n-attr="data-nota:nota.javascript">JavaScript</button></li>
+          <li><button class="tech" type="button" aria-pressed="false" data-projetos="life verbum" data-nota="Uso em projetos." data-i18n-attr="data-nota:nota.typescript">TypeScript</button></li>
+          <li><button class="tech" type="button" aria-pressed="true" data-projetos="aster life" data-nota="Em evolução, já aplicado no ASTER e no LIFE." data-i18n-attr="data-nota:nota.react">React</button></li>
+          <li><button class="tech" type="button" aria-pressed="false" data-projetos="verbum" data-nota="Aplicativo Android com Expo." data-i18n-attr="data-nota:nota.reactnative">React Native</button></li>
+          <li><button class="tech" type="button" aria-pressed="false" data-projetos="sonora" data-nota="Uso em projetos." data-i18n-attr="data-nota:nota.nodejs">Node.js</button></li>
+          <li><button class="tech" type="button" aria-pressed="false" data-projetos="sonora" data-nota="API da loja." data-i18n-attr="data-nota:nota.express">Express</button></li>
+          <li><button class="tech" type="button" aria-pressed="false" data-projetos="aster hub" data-nota="Uso em projetos." data-i18n-attr="data-nota:nota.php">PHP</button></li>
+          <li><button class="tech" type="button" aria-pressed="false" data-projetos="" data-nota="Em evolução. Certificado Python Essentials 1, da Cisco." data-i18n-attr="data-nota:nota.python">Python</button></li>
+          <li><button class="tech" type="button" aria-pressed="false" data-projetos="sonora aster" data-nota="Banco de dados." data-i18n-attr="data-nota:nota.postgresql">PostgreSQL</button></li>
+          <li><button class="tech" type="button" aria-pressed="false" data-projetos="hub" data-nota="Banco de dados." data-i18n-attr="data-nota:nota.mysql">MySQL</button></li>
+          <li><button class="tech" type="button" aria-pressed="false" data-projetos="verbum" data-nota="Banco de dados no aparelho." data-i18n-attr="data-nota:nota.sqlite">SQLite</button></li>
+          <li><button class="tech" type="button" aria-pressed="false" data-projetos="life" data-nota="Contas, banco e sincronização." data-i18n-attr="data-nota:nota.supabase">Supabase</button></li>
+          <li><button class="tech" type="button" aria-pressed="false" data-projetos="aftercode" data-nota="Anel 3D que reage à rolagem." data-i18n-attr="data-nota:nota.threejs">Three.js</button></li>
+          <li><button class="tech" type="button" aria-pressed="false" data-projetos="aftercode" data-nota="Animação." data-i18n-attr="data-nota:nota.gsap">GSAP</button></li>
+          <li><button class="tech" type="button" aria-pressed="false" data-projetos="aster life" data-nota="Ferramenta de build." data-i18n-attr="data-nota:nota.vite">Vite</button></li>
+          <li><button class="tech" type="button" aria-pressed="false" data-projetos="hub" data-nota="Interface." data-i18n-attr="data-nota:nota.bootstrap">Bootstrap</button></li>
+          <li><button class="tech" type="button" aria-pressed="false" data-projetos="hub" data-nota="Gráficos." data-i18n-attr="data-nota:nota.chartjs">Chart.js</button></li>
+          <li><button class="tech" type="button" aria-pressed="false" data-projetos="sonora" data-nota="Pagamento em modo de teste." data-i18n-attr="data-nota:nota.stripe">Stripe</button></li>
+          <li><button class="tech" type="button" aria-pressed="false" data-projetos="sonora aster life verbum aftercode" data-nota="Código aberto para consulta." data-i18n-attr="data-nota:nota.gitegithub" data-i18n="tech.gitegithub">Git e GitHub</button></li>
         </ul>
-      </section>
+        <div class="uso">
+          <p class="uso__txt" aria-live="polite"><strong id="usoNome">React</strong><span id="usoNota">Em evolução, já aplicado no ASTER e no LIFE.</span></p>
+          <ul class="tiles">
+            <li class="tile p-sonora" data-projeto="sonora"><span data-i18n="tile.sonora">Loja virtual</span><strong>SONORA®</strong></li>
+            <li class="tile p-aster is-on" data-projeto="aster"><span data-i18n="tile.aster">Rede social</span><strong>ASTER</strong></li>
+            <li class="tile p-life is-on" data-projeto="life"><span data-i18n="tile.life">Organização pessoal</span><strong>LIFE</strong></li>
+            <li class="tile p-verbum" data-projeto="verbum"><span data-i18n="tile.verbum">Leitura bíblica</span><strong>VERBUM</strong></li>
+            <li class="tile p-aftercode" data-projeto="aftercode"><span data-i18n="tile.aftercode">Experiência digital</span><strong>AFTERCODE®</strong></li>
+            <li class="tile p-hub" data-projeto="hub"><span data-i18n="tile.hub">Conclusão de curso</span><strong>Hub Fábricas</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-      <footer class="foot">
-        <p>© <span id="year">2026</span> Hentony Almeida. <span data-i18n="footer.rights">Todos os direitos reservados.</span></p>
-        <p class="foot__ic"><a href="https://www.linkedin.com/in/hentony-almeida" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg></a><a href="https://github.com/tonyhento" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.4 3.4 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.4 5.4 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.4 13.4 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.4 5.4 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.4 3.4 0 0 0 9 18.13V22"/></svg></a></p>
-      </footer>
-    </main>
-  </div>
+    <!-- ================= PROJETOS ================= -->
+    <section class="projetos" id="projetos">
+      <h2 class="h2 h2--grande"><span data-i18n="projects.h">Projetos</span><span class="ponto">.</span></h2>
+      <div class="cards">
+        <article class="card p-sonora claro" style="--n:0">
+          <div class="card__txt">
+            <p class="card__k" data-i18n="sonora.k">Projeto em destaque, 2026</p>
+            <h3 id="sonora">SONORA®</h3>
+            <p data-i18n="sonora.d">Loja virtual full stack de áudio, com catálogo, carrinho, checkout e painel administrativo, em português e inglês. Pagamento com Stripe em modo de teste.</p>
+            <p class="card__t" data-i18n="sonora.t">Node.js, Express, PostgreSQL, WebGL, Stripe (teste)</p>
+            <div class="btns">
+              <a class="btn" href="https://hentony.duckdns.org:3500" aria-describedby="sonora" data-i18n="btn.open">Acessar projeto</a>
+              <a class="btn btn--vazio" href="https://github.com/tonyhento/sonora" aria-describedby="sonora" data-i18n="btn.code">Ver código</a>
+            </div>
+          </div>
+          <img class="card__img" src="assets/img/sonora-home.webp" width="1400" height="700" loading="lazy" alt="Página inicial do SONORA" data-i18n-attr="alt:sonora.alt">
+        </article>
+        <article class="card p-aster claro" style="--n:1">
+          <div class="card__txt">
+            <p class="card__k" data-i18n="aster.k">Rede social, estudo</p>
+            <h3 id="aster">ASTER</h3>
+            <p data-i18n="aster.d">Rede social com feed, postagens, perfis e envio de avatar. É um projeto de aprendizado.</p>
+            <p class="card__t">React 19, Vite, PHP, PostgreSQL</p>
+            <div class="btns">
+              <a class="btn" href="https://hentony.duckdns.org:3100" aria-describedby="aster" data-i18n="btn.open">Acessar projeto</a>
+              <a class="btn btn--vazio" href="https://github.com/tonyhento/aster" aria-describedby="aster" data-i18n="btn.code">Ver código</a>
+            </div>
+          </div>
+          <img class="card__img" src="assets/img/aster-home.webp" width="1400" height="700" loading="lazy" alt="Página inicial do ASTER" data-i18n-attr="alt:aster.alt">
+        </article>
+        <article class="card p-life" style="--n:2">
+          <div class="card__txt">
+            <p class="card__k" data-i18n="life.k">Organização pessoal, 2026</p>
+            <h3 id="life">LIFE</h3>
+            <p data-i18n="life.d">Tarefas, hábitos, metas, finanças e saúde em um só lugar. Instala no celular como aplicativo e funciona sem internet, com sincronização. O acesso é por conta.</p>
+            <p class="card__t">React 19, TypeScript, Vite, Supabase, PWA</p>
+            <div class="btns">
+              <a class="btn" href="https://hentony.duckdns.org:3200" aria-describedby="life" data-i18n="btn.open">Acessar projeto</a>
+              <a class="btn btn--vazio" href="https://github.com/tonyhento/LIFE" aria-describedby="life" data-i18n="btn.code">Ver código</a>
+            </div>
+          </div>
+          <img class="card__img" src="assets/img/life-home.webp" width="1400" height="700" loading="lazy" alt="Página inicial do LIFE" data-i18n-attr="alt:life.alt">
+        </article>
+        <article class="card p-verbum claro" style="--n:3">
+          <div class="card__txt">
+            <p class="card__k" data-i18n="verbum.k">Aplicativo de leitura bíblica, 2026</p>
+            <h3 id="verbum">VERBUM</h3>
+            <p data-i18n="verbum.d">Leitura bíblica, devocional diário e diário espiritual, com busca e uso completo sem cadastro. Feito para Android, também roda no navegador.</p>
+            <p class="card__t">React Native, Expo, TypeScript, SQLite</p>
+            <div class="btns">
+              <a class="btn" href="https://hentony.duckdns.org:3400" aria-describedby="verbum" data-i18n="btn.open">Acessar projeto</a>
+              <a class="btn btn--vazio" href="https://github.com/tonyhento/VERBUM" aria-describedby="verbum" data-i18n="btn.code">Ver código</a>
+            </div>
+          </div>
+          <img class="card__img" src="assets/img/verbum-home.webp" width="1400" height="700" loading="lazy" alt="Página inicial do VERBUM" data-i18n-attr="alt:verbum.alt">
+        </article>
+        <article class="card p-aftercode" style="--n:4">
+          <div class="card__txt">
+            <p class="card__k" data-i18n="aftercode.k">Experiência digital, 2026</p>
+            <h3 id="aftercode">AFTERCODE®</h3>
+            <p data-i18n="aftercode.d">Publicação digital experimental sobre código como material criativo, com um anel 3D que muda de forma conforme a rolagem da página.</p>
+            <p class="card__t">JavaScript, Three.js, GSAP, Lenis</p>
+            <div class="btns">
+              <a class="btn" href="https://hentony.duckdns.org:3300" aria-describedby="aftercode" data-i18n="btn.open">Acessar projeto</a>
+              <a class="btn btn--vazio" href="https://github.com/tonyhento/AFTERCODE-" aria-describedby="aftercode" data-i18n="btn.code">Ver código</a>
+            </div>
+          </div>
+          <img class="card__img" src="assets/img/aftercode-home.webp" width="1400" height="700" loading="lazy" alt="Página inicial do AFTERCODE" data-i18n-attr="alt:aftercode.alt">
+        </article>
+      </div>
+    </section>
 
-  <script src="script.js"></script>
+    <!-- ================= CERTIFICAÇÕES ================= -->
+    <section class="sec sec--certs" id="certificacoes">
+      <h2 class="h2" data-i18n="certs.h">Certificações e formação</h2>
+      <div class="certs">
+        <div class="formacao">
+          <h3 data-i18n="certs.h1">Formação</h3>
+          <ul>
+            <li><h4 data-i18n="form1.t">Pós-graduação em Desenvolvimento Back-end com IA</h4><p data-i18n="form1.d">Unic, em andamento, de 12/08/2026 a 08/06/2027 (previsão)</p></li>
+            <li><h4 data-i18n="form2.t">Pós-graduação em Engenharia de Software</h4><p data-i18n="form2.d">Unic, concluída em 16/08/2026</p></li>
+            <li><h4 data-i18n="form3.t">Tecnólogo em Redes de Computadores</h4><p data-i18n="form3.d">Estácio, concluído em 03/07/2025</p></li>
+          </ul>
+        </div>
+        <div>
+          <h3 data-i18n="certs.h2">Certificações</h3>
+          <ul>
+            <li><h4>Computer Hardware Basics</h4><p data-i18n="cert1.d">Cisco Networking Academy, 26/04/2026</p></li>
+            <li><h4>IT Customer Support Basics</h4><p data-i18n="cert2.d">Cisco Networking Academy, 26/04/2026</p></li>
+            <li><h4 data-i18n="cert3.t">Certificação intermediária em Administração de Redes</h4><p data-i18n="cert3.d">Estácio, 320 h, 04/07/2025</p></li>
+            <li><h4>Cybersecurity Essentials</h4><p data-i18n="cert4.d">Cisco Networking Academy, 02/10/2023</p></li>
+            <li><h4>Python Essentials 1</h4><p data-i18n="cert5.d">Cisco Networking Academy, via Senac MS, 17/05/2023</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= CONTATO ================= -->
+  <footer class="contato claro" id="contato">
+    <svg class="sol contato__sun" viewBox="0 0 400 384" aria-hidden="true"><rect style="--i:0" x="152" y="0" width="96" height="16.5"/><rect style="--i:1" x="104" y="16" width="192" height="16.5"/><rect style="--i:2" x="88" y="32" width="224" height="16.5"/><rect style="--i:3" x="72" y="48" width="256" height="16.5"/><rect style="--i:4" x="56" y="64" width="288" height="16.5"/><rect style="--i:5" x="40" y="80" width="320" height="16.5"/><rect style="--i:6" x="24" y="96" width="352" height="16.5"/><rect style="--i:7" x="24" y="112" width="352" height="16.5"/><rect style="--i:8" x="24" y="128" width="352" height="16.5"/><rect style="--i:9" x="8" y="144" width="384" height="16.5"/><rect style="--i:10" x="8" y="160" width="384" height="16.5"/><rect style="--i:11" x="8" y="176" width="384" height="16.5"/><rect style="--i:12" x="8" y="192" width="384" height="16.5"/><rect style="--i:13" x="8" y="208" width="384" height="16.0"/><rect style="--i:14" x="8" y="224" width="384" height="15.1"/><rect style="--i:15" x="24" y="240" width="352" height="14.1"/><rect style="--i:16" x="24" y="256" width="352" height="13.2"/><rect style="--i:17" x="24" y="272" width="352" height="12.2"/><rect style="--i:18" x="40" y="288" width="320" height="11.2"/><rect style="--i:19" x="56" y="304" width="288" height="10.3"/><rect style="--i:20" x="72" y="320" width="256" height="9.4"/><rect style="--i:21" x="88" y="336" width="224" height="8.4"/><rect style="--i:22" x="104" y="352" width="192" height="7.5"/><rect style="--i:23" x="152" y="368" width="96" height="6.5"/></svg>
+    <div class="contato__in">
+      <h2 class="h2" data-i18n-html="contact.h">Vamos<br>conversar.</h2>
+      <p data-i18n="contact.p">Estou aberto a oportunidades como desenvolvedor Full Stack júnior. O melhor caminho é pelo LinkedIn ou pelo GitHub.</p>
+      <div class="btns"><a class="btn" href="https://www.linkedin.com/in/hentony-almeida">LinkedIn</a><a class="btn btn--vazio" href="https://github.com/tonyhento">GitHub</a></div>
+    </div>
+    <p class="contato__fim">© <span id="year">2026</span> Hentony Almeida. <span data-i18n="footer.rights">Todos os direitos reservados.</span></p>
+  </footer>
+
+  <script src="script.js?v=2"></script>
 </body>
 </html>

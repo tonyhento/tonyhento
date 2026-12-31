@@ -9,56 +9,99 @@
   var HTML_LANG = { pt: 'pt-BR', en: 'en' };
 
   var dict = { pt: {}, en: {
-    'skip': 'Skip to content',
-    'nav.home': 'Home',
-    'hero.alt': 'Pixel-art portrait of Hentony Almeida',
-    'hero.tagline': 'Building<br>Modern Digital<br>Experiences.',
-    'hero.sub': 'Full Stack developer in training from Campo Grande, Brazil, looking for a first opportunity in the field.',
-    'side.about': 'About me', 'side.skills': 'Skills', 'side.projects': 'Projects',
-    'side.journey': 'Journey', 'side.certs': 'Certifications', 'side.contact': 'Contact',
-
-    'about.eyebrow': 'MY JOURNEY',
-    'about.t1': 'About me', 'about.t2': '&', 'about.t3': 'my journey',
-    'about.p1': "I'm Hentony Almeida, a Full Stack developer in training focused on building web applications that combine functionality, design and user experience.",
-    'about.p2': 'My programming journey began in 2023 at Senac Hub Academy in Campo Grande (MS). After a period spent exploring other areas and deepening my interest in design, I resumed my studies in 2026, focused on building my own projects, improving my technical skills and finding my first professional opportunity as a developer.',
-    'about.hlk': 'FULL STACK DEVELOPER IN TRAINING',
-    'about.hlv': 'Every project is a chance to learn new technologies, solve real problems and grow as a professional. I also have an infrastructure background, with a degree in Computer Networks, to understand how applications work behind the screen.',
-    'journey.h1': 'Building', 'journey.h2': 'my', 'journey.h3': 'journey',
-    'journey.t1': 'Systems Development', 'journey.o1': 'Senac Hub Academy', 'journey.d1': 'First contact with programming, in Campo Grande (MS). That same year, Cisco Python Essentials 1 and Cybersecurity Essentials.', 'journey.g1': 'Career start',
-    'journey.t2': 'Hub Fábricas project', 'journey.o2': 'Senac Hub Academy', 'journey.d2': 'Finished the course by delivering Hub Fábricas, a web system in PHP and MySQL.', 'journey.g2': 'Final project',
-    'journey.t3': 'Computer Networks', 'journey.o3': 'Estácio', 'journey.d3': 'Associate degree completed on 07/03/2025, with an intermediate certification in Network Administration.', 'journey.g3': 'Higher education',
-    'journey.t4': 'Back, fully focused', 'journey.o4': 'Own projects', 'journey.d4': 'Building SONORA and ASTER and studying new technologies, looking for an opportunity in the field.', 'journey.g4': 'In progress',
-    'journey.xt': 'Professional experience',
-    'journey.xd': "I worked as an intern in logistics, spreadsheets and product management. It wasn't a programming role, but it built organization, attention to process and communication, which I bring to my software projects.",
-    'skills.h1': 'Technical', 'skills.h2': 'skills',
-    'skills.intro': "The bars show my current level of use, not a grade: what I've applied in projects and what I'm still learning.",
-    'skills.l1': 'Used in projects', 'skills.l2': 'Growing', 'skills.l3': 'Learning',
-    'tools.h1': 'Tools', 'tools.h2': 'and', 'tools.h3': 'Technology',
-
-    'projects.h1': 'Projects',
-    'projects.sonora.alt1': 'SONORA home page', 'projects.sonora.alt2': 'SONORA collection page',
-    'projects.sonora.k': 'Featured project · 2026',
-    'p.sonora.d': 'Full stack audio e-commerce with catalog, cart, checkout and an admin panel, in Portuguese and English. Payment with Stripe in test mode; not published yet.',
-    'p.aster.d': 'Social network with feed, posts, profiles and avatar upload. Runs locally and is a learning project.',
-    'p.hub.d': 'Web system from the Systems Development course at Senac Hub Academy, with an admin area, charts and PDF. Private repository.',
-    'projects.aster.alt': 'ASTER',
-    'projects.repo': 'View code on GitHub ↗',
-    'projects.aster.k': 'Social network · study project',
-    'projects.hub.alt': 'Home page of the Hub Fábricas website',
-    'projects.hub.k': 'Final course project · 2024',
-
-    'certs.eyebrow': 'EDUCATION', 'certs.h1': 'Certifications', 'certs.h2': 'and education',
-    'certs.c1': 'Associate degree in Computer Networks', 'certs.c1d': 'Estácio · completed 07/03/2025',
-    'certs.c2': 'Intermediate certification in Network Administration', 'certs.c2d': 'Estácio · 320 h · 07/04/2025',
-    'certs.c3d': 'Cisco Networking Academy, via Senac MS · 05/17/2023',
-    'certs.c4d': 'Cisco Networking Academy · 10/02/2023',
-    'certs.c5d': 'Cisco Networking Academy · 04/26/2026',
-    'certs.c6d': 'Cisco Networking Academy · 04/26/2026',
-
-    'contact.h1': "Let's talk",
-    'contact.lead': "I'm open to junior Full Stack developer opportunities. The best way to reach me is through LinkedIn or GitHub.",
-    'contact.loc': 'Location', 'contact.cardt': 'Prefer to go straight to it?', 'contact.cardd': 'See my professional profile or my repositories.',
-    'footer.rights': 'All rights reserved.'
+    "nav.about": "About",
+    "nav.skills": "Skills",
+    "nav.projects": "Projects",
+    "nav.certs": "Certifications",
+    "nav.contact": "Contact",
+    "ano1.t": "Systems Development",
+    "ano1.o": "Senac Hub Academy",
+    "ano1.d": "First contact with programming, in Campo Grande (MS). That same year, Cisco Python Essentials 1 and Cybersecurity Essentials.",
+    "ano2.t": "Hub Fábricas project",
+    "ano2.o": "Senac Hub Academy",
+    "ano2.d": "Finished the course by delivering Hub Fábricas, a web system in PHP and MySQL.",
+    "ano3.t": "Computer Networks",
+    "ano3.o": "Estácio, 2023 to 2025",
+    "ano3.d": "Technology degree completed on July 3, 2025, with an intermediate certification in Network Administration.",
+    "ano4.t": "Back, fully focused",
+    "ano4.o": "Own projects",
+    "ano4.d": "SONORA, ASTER, LIFE, VERBUM and AFTERCODE online, looking for an opportunity in the field.",
+    "nota.htmlecss": "Used in projects.",
+    "tech.htmlecss": "HTML and CSS",
+    "nota.javascript": "Used in projects.",
+    "nota.typescript": "Used in projects.",
+    "nota.react": "Still learning, already used in ASTER and LIFE.",
+    "nota.reactnative": "Android app with Expo.",
+    "nota.nodejs": "Used in projects.",
+    "nota.express": "Store API.",
+    "nota.php": "Used in projects.",
+    "nota.python": "Still learning. Cisco Python Essentials 1 certificate.",
+    "nota.postgresql": "Database.",
+    "nota.mysql": "Database.",
+    "nota.sqlite": "On-device database.",
+    "nota.supabase": "Accounts, database and sync.",
+    "nota.threejs": "3D ring that reacts to scrolling.",
+    "nota.gsap": "Animation.",
+    "nota.vite": "Build tool.",
+    "nota.bootstrap": "Interface.",
+    "nota.chartjs": "Charts.",
+    "nota.stripe": "Payments in test mode.",
+    "nota.gitegithub": "Code open to browse.",
+    "tech.gitegithub": "Git and GitHub",
+    "tile.sonora": "Online store",
+    "tile.aster": "Social network",
+    "tile.life": "Personal organization",
+    "tile.verbum": "Bible reading",
+    "tile.aftercode": "Digital experience",
+    "tile.hub": "Final course project",
+    "sonora.alt": "SONORA home page",
+    "sonora.t": "Node.js, Express, PostgreSQL, WebGL, Stripe (test)",
+    "sonora.k": "Featured project, 2026",
+    "sonora.d": "Full stack audio store with catalog, cart, checkout and admin panel, in Portuguese and English. Stripe payments in test mode.",
+    "btn.open": "Open project",
+    "btn.code": "View code",
+    "aster.alt": "ASTER home page",
+    "aster.k": "Social network, study",
+    "aster.d": "Social network with feed, posts, profiles and avatar upload. It is a learning project.",
+    "life.alt": "LIFE home page",
+    "life.k": "Personal organization, 2026",
+    "life.d": "Tasks, habits, goals, finances and health in one place. Installs on your phone as an app and works offline, with sync. Access requires an account.",
+    "verbum.alt": "VERBUM home page",
+    "verbum.k": "Bible reading app, 2026",
+    "verbum.d": "Bible reading, daily devotional and spiritual journal, with search and full use without an account. Made for Android, also runs in the browser.",
+    "aftercode.alt": "AFTERCODE home page",
+    "aftercode.k": "Digital experience, 2026",
+    "aftercode.d": "Experimental digital publication about code as a creative material, with a 3D ring that changes shape as you scroll.",
+    "form1.t": "Postgraduate degree in Back-end Development with AI",
+    "form1.d": "Unic, in progress, August 12, 2026 to June 8, 2027 (expected)",
+    "form2.t": "Postgraduate degree in Software Engineering",
+    "form2.d": "Unic, completed August 16, 2026",
+    "form3.t": "Technology degree in Computer Networks",
+    "form3.d": "Estácio, completed July 3, 2025",
+    "cert1.d": "Cisco Networking Academy, April 26, 2026",
+    "cert2.d": "Cisco Networking Academy, April 26, 2026",
+    "cert3.t": "Intermediate certification in Network Administration",
+    "cert3.d": "Estácio, 320 h, July 4, 2025",
+    "cert4.d": "Cisco Networking Academy, October 2, 2023",
+    "cert5.d": "Cisco Networking Academy, via Senac MS, May 17, 2023",
+    "hero.alt": "Pixel art portrait of Hentony Almeida, wearing glasses and a black jacket",
+    "skip": "Skip to content",
+    "hero.tagline": "Building<br>Modern Digital<br>Experiences.",
+    "hero.sub": "Full Stack developer in training, from Campo Grande (MS), Brazil, looking for a first opportunity in the field.",
+    "hero.btn": "View projects",
+    "about.h": "About me and my journey",
+    "about.p1": "I'm Hentony Almeida, a Full Stack developer in training, focused on web applications that combine functionality, design and user experience.",
+    "about.p2": "After a period spent exploring other areas and deepening my interest in design, I resumed my studies in 2026, focused on my own projects and on finding my first opportunity as a developer.",
+    "about.p3": "I also have an infrastructure background, with a degree in Computer Networks, to understand how applications work behind the screen.",
+    "skills.h": "Skills",
+    "skills.p": "Pick a technology to see which projects use it.",
+    "projects.h": "Projects",
+    "certs.h": "Certifications and education",
+    "certs.h1": "Education",
+    "certs.h2": "Certifications",
+    "contact.h": "Let's<br>talk.",
+    "contact.p": "I'm open to junior Full Stack developer opportunities. The best way to reach me is through LinkedIn or GitHub.",
+    "footer.rights": "All rights reserved."
   }};
 
   function get() {
@@ -68,7 +111,6 @@
   var current = get();
 
   function capturePT() {
-    var n;
     document.querySelectorAll('[data-i18n]').forEach(function (el) { dict.pt[el.getAttribute('data-i18n')] = el.textContent; });
     document.querySelectorAll('[data-i18n-html]').forEach(function (el) { dict.pt[el.getAttribute('data-i18n-html')] = el.innerHTML; });
     document.querySelectorAll('[data-i18n-attr]').forEach(function (el) {
@@ -102,8 +144,8 @@
     });
     var m = document.querySelector('meta[name="description"]');
     if (m) m.setAttribute('content', current === 'en'
-      ? 'Portfolio of Hentony Almeida, Full Stack developer in training: SONORA, ASTER and Hub Fábricas projects, Computer Networks degree and certifications.'
-      : 'Portfólio de Hentony Almeida, desenvolvedor Full Stack em formação: projetos SONORA, ASTER e Hub Fábricas, formação em Redes de Computadores e certificações.');
+      ? 'Portfolio of Hentony Almeida, Full Stack developer in training: SONORA, ASTER, LIFE, VERBUM and AFTERCODE projects, education and certifications.'
+      : 'Portfólio de Hentony Almeida, desenvolvedor Full Stack em formação: projetos SONORA, ASTER, LIFE, VERBUM e AFTERCODE, formação e certificações.');
     document.title = current === 'en'
       ? 'Hentony Almeida — Full Stack developer in training'
       : 'Hentony Almeida — Desenvolvedor Full Stack em formação';
@@ -122,7 +164,6 @@
     capturePT();
     translateDom();
     document.querySelectorAll('[data-lang-switch]').forEach(function (b) { b.addEventListener('click', toggle); });
-    document.body.classList.remove('i18n-pending');
   }
   window.addEventListener('storage', function (e) { if (e.key === KEY && LANGS.indexOf(e.newValue) > -1) { current = e.newValue; translateDom(); } });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
