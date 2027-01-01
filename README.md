@@ -9,7 +9,7 @@ Sou o Hentony, desenvolvedor Full Stack. Gosto de levar um projeto da primeira t
 
 Comecei a programar em 2023, no Senac Hub Academy. Depois passei um tempo perto do design, e é por isso que cuido tanto de tipografia, cor e movimento. Em 2026 voltei com foco total: terminei uma pós em Engenharia de Software e coloquei cinco projetos no ar.
 
-Também sou formado em Redes de Computadores, então entendo o que acontece entre o servidor e a tela. Agora estudo back-end com IA e inglês, e procuro **minha primeira vaga como desenvolvedor júnior**, de preferência remota.
+Também sou formado em Redes de Computadores, então entendo o que acontece entre o servidor e a tela. Agora estudo back-end com IA e inglês. Em 2027 quero concluir essa pós, começar a próxima e colocar novos projetos no ar.
 
 ## Linguagens e ferramentas
 
@@ -25,7 +25,7 @@ JavaScript, PHP e PostgreSQL já sustentam projetos meus no ar. React e Python s
 
 ## Formação
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/formacao-2024-escuro.svg"><img src="assets/github/formacao-2024-claro.svg" alt="2024: Desenvolvimento de Sistemas, Senac Hub Academy" width="205"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/formacao-2025-escuro.svg"><img src="assets/github/formacao-2025-claro.svg" alt="2025: Tecnólogo em Redes de Computadores, Estácio" width="205"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/formacao-2026-escuro.svg"><img src="assets/github/formacao-2026-claro.svg" alt="2026: Pós-graduação em Engenharia de Software, Unic" width="205"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/formacao-2027-escuro.svg"><img src="assets/github/formacao-2027-claro.svg" alt="2027: Pós-graduação em Back-end com IA, Unic, em curso" width="205"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/formacao-2024-escuro.svg"><img src="assets/github/formacao-2024-claro.svg" alt="2024: Desenvolvimento de Sistemas, Senac Hub Academy" width="205"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/formacao-2025-escuro.svg"><img src="assets/github/formacao-2025-claro.svg" alt="2025: Tecnólogo em Redes de Computadores, Estácio" width="205"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/formacao-2026-escuro.svg"><img src="assets/github/formacao-2026-claro.svg" alt="2026: Pós-graduação em Engenharia de Software, Unopar" width="205"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/formacao-2027-escuro.svg"><img src="assets/github/formacao-2027-claro.svg" alt="2027: Pós-graduação em Back-end com IA, Unopar, em curso" width="205"></picture>
 
 **Certificações:** Administração de Redes (Estácio, 320 h) e, pela Cisco, Python Essentials 1, Cybersecurity Essentials, Computer Hardware Basics e IT Customer Support Basics.
 
@@ -39,8 +39,8 @@ JavaScript, PHP e PostgreSQL já sustentam projetos meus no ar. React e Python s
 | [**ASTER**](https://hentony.duckdns.org:3100) | Rede social com feed, perfis e coleções<br><sub>React, PHP, PostgreSQL</sub> | [abrir](https://github.com/tonyhento/aster) |
 | [**AFTERCODE**](https://hentony.duckdns.org:3300) | Experiência digital com um anel 3D<br><sub>JavaScript, Three.js, GSAP</sub> | [abrir](https://github.com/tonyhento/AFTERCODE-) |
 
-## De volta com foco total
+## Meus últimos 12 meses
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tonyhento/tonyhento/animacao/corrida-escuro.svg"><img src="https://raw.githubusercontent.com/tonyhento/tonyhento/animacao/corrida-claro.svg" alt="Animação: um Hentony em pixel corre pelos commits dos últimos 12 meses, semana por semana." width="100%"></picture>
 
-Quer conversar sobre uma vaga ou um projeto? [Me chame no LinkedIn.](https://www.linkedin.com/in/hentony-almeida)
+Aberto a oportunidades. Quer conversar sobre um projeto? [Me chame no LinkedIn.](https://www.linkedin.com/in/hentony-almeida)
