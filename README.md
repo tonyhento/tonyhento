@@ -1,93 +1,46 @@
-<h1 align="center">Olá, eu sou o Hentony Almeida 👋</h1>
+<a href="https://hentony.duckdns.org/"><img src="assets/github/banner.svg" alt="Hentony Almeida, desenvolvedor Full Stack. Ver portfólio." width="100%"></a>
 
-<p align="center">
-  Desenvolvedor Full Stack em formação · Campo Grande, MS 🇧🇷<br>
-  Construindo experiências digitais modernas.
-</p>
+<a href="https://hentony.duckdns.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/botao-portfolio-escuro.svg"><img src="assets/github/botao-portfolio-claro.svg" alt="hentony.duckdns.org" height="40"></picture></a>
+<a href="https://www.linkedin.com/in/hentony-almeida"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/botao-linkedin-escuro.svg"><img src="assets/github/botao-linkedin-claro.svg" alt="LinkedIn" height="40"></picture></a>
 
-<p align="center">
-  <a href="https://tonyhento.github.io/tonyhento/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-06a2c2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
-  <a href="https://www.linkedin.com/in/hentony-almeida"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
+## Sobre mim
 
----
+Sou o Hentony, desenvolvedor Full Stack. Gosto de levar um projeto da primeira tela até ele funcionar no ar, com banco de dados, login e um visual que não pareça igual aos outros.
 
-## 🚀 Sobre mim
+Comecei a programar em 2023, no Senac Hub Academy. Depois passei um tempo perto do design, e é por isso que cuido tanto de tipografia, cor e movimento. Em 2026 voltei com foco total: terminei uma pós em Engenharia de Software e coloquei cinco projetos no ar.
 
-- 💻 Desenvolvedor Full Stack em formação, com foco em aplicações web que combinam funcionalidade, design e experiência do usuário.
-- 🎓 Tecnólogo em Redes de Computadores (Estácio, 2025) e curso de Desenvolvimento de Sistemas no Senac Hub Academy (2023–2024).
-- 🌱 Estudando e construindo projetos próprios para evoluir em back-end, banco de dados e interfaces.
-- 🔎 Em busca da minha primeira oportunidade como desenvolvedor.
+Também sou formado em Redes de Computadores, então entendo o que acontece entre o servidor e a tela. Agora estudo back-end com IA e inglês, e procuro **minha primeira vaga como desenvolvedor júnior**, de preferência remota.
 
-## 🛠️ Tecnologias
+## Linguagens e ferramentas
 
-**Uso em projetos**
+<table>
+<tr><th align="left">Tela</th><td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/tec-html-escuro.svg"><img src="assets/github/tec-html-claro.svg" alt="HTML" height="34"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/tec-css-escuro.svg"><img src="assets/github/tec-css-claro.svg" alt="CSS" height="34"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/tec-javascript-escuro.svg"><img src="assets/github/tec-javascript-claro.svg" alt="JavaScript" height="34"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/tec-typescript-escuro.svg"><img src="assets/github/tec-typescript-claro.svg" alt="TypeScript" height="34"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/tec-react-escuro.svg"><img src="assets/github/tec-react-claro.svg" alt="React" height="34"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/tec-react-native-escuro.svg"><img src="assets/github/tec-react-native-claro.svg" alt="React Native" height="34"></picture></td></tr>
+<tr><th align="left">Servidor</th><td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/tec-node-escuro.svg"><img src="assets/github/tec-node-claro.svg" alt="Node.js" height="34"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/tec-express-escuro.svg"><img src="assets/github/tec-express-claro.svg" alt="Express" height="34"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/tec-php-escuro.svg"><img src="assets/github/tec-php-claro.svg" alt="PHP" height="34"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/tec-python-escuro.svg"><img src="assets/github/tec-python-claro.svg" alt="Python" height="34"></picture></td></tr>
+<tr><th align="left">Dados</th><td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/tec-postgresql-escuro.svg"><img src="assets/github/tec-postgresql-claro.svg" alt="PostgreSQL" height="34"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/tec-mysql-escuro.svg"><img src="assets/github/tec-mysql-claro.svg" alt="MySQL" height="34"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/tec-sqlite-escuro.svg"><img src="assets/github/tec-sqlite-claro.svg" alt="SQLite" height="34"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/tec-supabase-escuro.svg"><img src="assets/github/tec-supabase-claro.svg" alt="Supabase" height="34"></picture></td></tr>
+<tr><th align="left">Movimento</th><td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/tec-three-escuro.svg"><img src="assets/github/tec-three-claro.svg" alt="Three.js" height="34"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/tec-gsap-escuro.svg"><img src="assets/github/tec-gsap-claro.svg" alt="GSAP" height="34"></picture></td></tr>
+<tr><th align="left">Ferramentas</th><td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/tec-git-escuro.svg"><img src="assets/github/tec-git-claro.svg" alt="Git" height="34"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/tec-vite-escuro.svg"><img src="assets/github/tec-vite-claro.svg" alt="Vite" height="34"></picture></td></tr>
+</table>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+JavaScript, PHP e PostgreSQL já sustentam projetos meus no ar. React e Python são os que mais estou evoluindo.
 
-**Em evolução / aprendendo**
+## Formação
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/formacao-2024-escuro.svg"><img src="assets/github/formacao-2024-claro.svg" alt="2024: Desenvolvimento de Sistemas, Senac Hub Academy" width="205"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/formacao-2025-escuro.svg"><img src="assets/github/formacao-2025-claro.svg" alt="2025: Tecnólogo em Redes de Computadores, Estácio" width="205"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/formacao-2026-escuro.svg"><img src="assets/github/formacao-2026-claro.svg" alt="2026: Pós-graduação em Engenharia de Software, Unic" width="205"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/formacao-2027-escuro.svg"><img src="assets/github/formacao-2027-claro.svg" alt="2027: Pós-graduação em Back-end com IA, Unic, em curso" width="205"></picture>
 
-## 📊 GitHub
+**Certificações:** Administração de Redes (Estácio, 320 h) e, pela Cisco, Python Essentials 1, Cybersecurity Essentials, Computer Hardware Basics e IT Customer Support Basics.
 
-<p align="center">
-  <img height="170" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=tonyhento&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=06a2c2&icon_color=06a2c2">
-  <img height="170" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tonyhento&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=06a2c2">
-</p>
+## Projetos no ar
 
-## 📁 Projetos em destaque
+| Projeto | O que é | Código |
+| --- | --- | --- |
+| [**SONORA**](https://hentony.duckdns.org:3500) | Loja virtual de óculos, com carrinho, pedidos e painel<br><sub>Node.js, Express, PostgreSQL</sub> | [abrir](https://github.com/tonyhento/sonora) |
+| [**LIFE**](https://hentony.duckdns.org:3200) | Tarefas, hábitos, metas, finanças e saúde<br><sub>React, TypeScript, Supabase</sub> | [abrir](https://github.com/tonyhento/LIFE) |
+| [**VERBUM**](https://hentony.duckdns.org:3400) | Bíblia, devocional e diário, na web e no celular<br><sub>React Native, Expo, SQLite</sub> | [abrir](https://github.com/tonyhento/VERBUM) |
+| [**ASTER**](https://hentony.duckdns.org:3100) | Rede social com feed, perfis e coleções<br><sub>React, PHP, PostgreSQL</sub> | [abrir](https://github.com/tonyhento/aster) |
+| [**AFTERCODE**](https://hentony.duckdns.org:3300) | Experiência digital com um anel 3D<br><sub>JavaScript, Three.js, GSAP</sub> | [abrir](https://github.com/tonyhento/AFTERCODE-) |
 
-### SONORA®
-Loja virtual full stack de óculos conceituais, com catálogo, carrinho, checkout, painel administrativo e interface em português e inglês. O pagamento usa o Stripe em modo de teste.
+## De volta com foco total
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express_5-000000?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/corrida-escuro.svg"><img src="assets/github/corrida-claro.svg" alt="Animação: um Hentony em pixel corre pelos commits do último ano, semana por semana." width="100%"></picture>
 
-<a href="https://github.com/tonyhento/sonora"><img src="assets/img/sonora-home.webp" alt="Página inicial do SONORA" width="720"></a>
-
-🔗 [Ver o código](https://github.com/tonyhento/sonora)
-
-### ASTER
-Rede social com feed, postagens, perfis e envio de avatar. Projeto de aprendizado, executado localmente.
-
-![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-### SENAC Hub Fábricas
-Projeto de conclusão do curso de Desenvolvimento de Sistemas (Senac Hub Academy, 2024): sistema web com área administrativa, gráficos e geração de PDF. Repositório privado.
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
-
-<img src="assets/img/hub-fabricas.webp" alt="Página inicial do Hub Fábricas" width="720">
-
-## 🏅 Formação e certificações
-
-- Tecnólogo em Redes de Computadores — Estácio (concluído em 03/07/2025)
-- Certificação intermediária em Administração de Redes — Estácio (320 h)
-- Python Essentials 1, Cybersecurity Essentials, Computer Hardware Basics e IT Customer Support Basics — Cisco Networking Academy
-
----
-
-<p align="center">
-  Estou aberto a oportunidades como desenvolvedor Full Stack júnior. Vamos conversar? 🤝
-</p>
+Quer conversar sobre uma vaga ou um projeto? [Me chame no LinkedIn.](https://www.linkedin.com/in/hentony-almeida)
