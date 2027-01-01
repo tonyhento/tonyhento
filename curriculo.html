@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Currículo de Hentony Almeida</title>
+<meta name="description" content="Currículo de Hentony Almeida, desenvolvedor Full Stack júnior.">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<style>
+@font-face{font-family:'Big Shoulders';font-weight:900;font-display:swap;src:url('assets/fonts/big-shoulders-latin-900-normal.woff2') format('woff2')}
+@font-face{font-family:'Special Gothic';font-weight:400;font-display:swap;src:url('assets/fonts/special-gothic-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Special Gothic';font-weight:600;font-display:swap;src:url('assets/fonts/special-gothic-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Special Gothic';font-weight:700;font-display:swap;src:url('assets/fonts/special-gothic-latin-700-normal.woff2') format('woff2')}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#ebe7dd;color:#101828;font:400 11pt/1.42 'Special Gothic',system-ui,sans-serif}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+a{color:inherit;text-decoration:none}
+.folha a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:3px solid #0aa5c0;outline-offset:3px}
+.barra{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px clamp(16px,3vw,40px);background:#f4f1ea;border-bottom:2px solid #101828;font-size:16px}
+.barra .volta{margin-right:auto;font-weight:600;padding:10px 0}
+.btn{padding:10px 18px;border:2px solid #101828;background:#101828;color:#fff;font:700 16px 'Special Gothic',system-ui,sans-serif;cursor:pointer}
+.btn--vazio{background:none;color:#101828}
+.folha{width:210mm;max-width:calc(100% - 24px);margin:28px auto 48px;padding:15mm 17mm;background:#fff}
+h1{font:900 34pt/.95 'Big Shoulders',Impact,sans-serif;text-transform:uppercase}
+.cargo{font-weight:600;font-size:13pt;color:#00697d;margin:4pt 0 3pt}
+header a{color:#00697d}
+section{margin-top:13pt}
+.cargo span{font-weight:400;font-size:11pt;color:#101828;margin-left:5pt}
+h2{font-weight:700;font-size:13pt;line-height:1.2;padding-bottom:3pt;margin-bottom:6pt;border-bottom:1.5pt solid #101828;break-after:avoid}
+article{break-inside:avoid}
+article+article{margin-top:7pt}
+.linha{display:flex;justify-content:space-between;gap:14pt;align-items:baseline}
+h3{font-size:11pt;font-weight:700}
+h3 a{font-weight:400;color:#00697d;margin-left:5pt}
+.curta+.curta{margin-top:1.5pt}
+.cert{margin-top:5pt}
+.quando{white-space:nowrap;color:#475467}
+.meta{color:#475467}
+.meta a{color:#00697d}
+ul{padding-left:13pt}
+li{margin-top:1.5pt}
+dl div{display:flex;gap:10pt;margin-top:1.5pt}
+dt{flex:0 0 96pt;font-weight:600}
+b{font-weight:600}
+@media (max-width:640px){.folha{padding:24px 18px}.linha{display:block}.quando{white-space:normal}dl div{display:block;margin-top:6pt}.meta a,header a{overflow-wrap:anywhere}.barra .volta{width:100%;padding:0}}
+@page{size:A4;margin:14mm 17mm}
+@media print{body{background:#fff}.barra{display:none}.folha{width:auto;max-width:none;margin:0;padding:0}}
+</style>
+</head>
+<body>
+<nav class="barra" aria-label="Ações do currículo"><a class="volta" href="./">&larr; Voltar ao portfólio</a><button class="btn" type="button" onclick="window.print()">Imprimir</button><a class="btn btn--vazio" href="assets/curriculo-hentony-almeida.pdf" download>Baixar PDF</a></nav>
+<main class="folha">
+<header><h1>Hentony Almeida</h1><p class="cargo">Desenvolvedor Full Stack Júnior <span>Cuiabá, MT</span></p><p><a href="https://hentony.duckdns.org">hentony.duckdns.org</a> | <a href="https://www.linkedin.com/in/hentony-almeida">linkedin.com/in/hentony-almeida</a> | <a href="https://github.com/tonyhento">github.com/tonyhento</a></p></header>
+<section><h2>Resumo</h2><p>Desenvolvedor full stack em formação, com cinco projetos próprios no ar, da interface ao banco de dados. Programo desde 2023 e trago do suporte técnico a prática de diagnosticar problemas.</p></section>
+<section><h2>Habilidades técnicas</h2><dl><div><dt>Front-end</dt><dd>HTML, CSS, JavaScript, TypeScript, React, React Native</dd></div><div><dt>Back-end e dados</dt><dd>Node.js, Express, PHP, APIs REST, PostgreSQL, MySQL, SQLite, Supabase</dd></div><div><dt>Infraestrutura</dt><dd>Git, GitHub, redes, hardware, publicação em servidor Linux</dd></div><div><dt>Em estudo</dt><dd>Python, Next.js, inglês</dd></div></dl></section>
+<section><h2>Projetos</h2><article><div class="linha"><h3>ASTER <a href="https://hentony.duckdns.org:3100">hentony.duckdns.org:3100</a></h3><p class="quando">React, PHP, PostgreSQL</p></div><p>Rede social de estudo com feed, postagens e perfis, consumindo uma API REST própria.</p></article><article><div class="linha"><h3>LIFE <a href="https://hentony.duckdns.org:3200">hentony.duckdns.org:3200</a></h3><p class="quando">React, TypeScript, PostgreSQL</p></div><p>Tarefas, hábitos e finanças. Instala no celular, funciona sem internet e tem demonstração aberta.</p></article><article><div class="linha"><h3>AFTERCODE <a href="https://hentony.duckdns.org:3300">hentony.duckdns.org:3300</a></h3><p class="quando">JavaScript, Three.js, GSAP</p></div><p>Publicação digital experimental com um anel 3D que muda de forma conforme a rolagem.</p></article><article><div class="linha"><h3>VERBUM <a href="https://hentony.duckdns.org:3400">hentony.duckdns.org:3400</a></h3><p class="quando">React Native, Expo, SQLite</p></div><p>Leitura bíblica, devocional e diário, no navegador e no celular, sem precisar de cadastro.</p></article><article><div class="linha"><h3>SONORA <a href="https://hentony.duckdns.org:3500">hentony.duckdns.org:3500</a></h3><p class="quando">Node.js, Express, PostgreSQL</p></div><p>Loja virtual de óculos com login, carrinho, checkout em modo de teste e painel administrativo.</p></article></section>
+<section><h2>Experiência profissional</h2><article><div class="linha"><h3>Estagiário, SESP-MT, Cuiabá</h3><p class="quando">maio de 2026 – atual</p></div><p>Planilhas de controle, conferência de dados, estoque e apoio à logística.</p></article><article><div class="linha"><h3>Suporte técnico, Kadri Tecnologia, Cuiabá</h3><p class="quando">julho de 2025 – fevereiro de 2026</p></div><p>Diagnóstico e manutenção de computadores, instalação de sistemas, backup e atendimento ao cliente.</p></article><article><div class="linha"><h3>Recepcionista, Hospital Adventista do Pênfigo, Campo Grande</h3><p class="quando">julho de 2024 – março de 2025</p></div><p>Atendimento ao público, faturamento de documentos e suporte no uso de sistemas hospitalares.</p></article></section>
+<section><h2>Formação e certificações</h2><div class="linha curta"><p><b>Pós em Desenvolvimento Back-end com IA</b>, Unopar</p><p class="quando">previsão: junho de 2027</p></div><div class="linha curta"><p><b>Pós em Engenharia de Software</b>, Unopar</p><p class="quando">agosto de 2026</p></div><div class="linha curta"><p><b>Tecnólogo em Redes de Computadores</b>, Estácio</p><p class="quando">julho de 2025</p></div><div class="linha curta"><p><b>Técnico em Desenvolvimento de Sistemas</b>, Senac (projeto final: Hub Fábricas)</p><p class="quando">2024</p></div><p class="cert"><b>Certificações:</b> Administração de Redes (Estácio, 320 h); Python Essentials 1, Cybersecurity Essentials, Computer Hardware Basics e IT Customer Support Basics (Cisco).</p></section>
+</main>
+</body>
+</html>

@@ -34,7 +34,7 @@ JavaScript, PHP e PostgreSQL já sustentam projetos meus no ar. React e Python s
 | Projeto | O que é | Código |
 | --- | --- | --- |
 | [**SONORA**](https://hentony.duckdns.org:3500) | Loja virtual de óculos, com carrinho, pedidos e painel<br><sub>Node.js, Express, PostgreSQL</sub> | [abrir](https://github.com/tonyhento/sonora) |
-| [**LIFE**](https://hentony.duckdns.org:3200) | Tarefas, hábitos, metas, finanças e saúde<br><sub>React, TypeScript, Supabase</sub> | [abrir](https://github.com/tonyhento/LIFE) |
+| [**LIFE**](https://hentony.duckdns.org:3200) | Tarefas, hábitos, metas, finanças e saúde<br><sub>React, TypeScript, PostgreSQL</sub> | [abrir](https://github.com/tonyhento/LIFE) |
 | [**VERBUM**](https://hentony.duckdns.org:3400) | Bíblia, devocional e diário, na web e no celular<br><sub>React Native, Expo, SQLite</sub> | [abrir](https://github.com/tonyhento/VERBUM) |
 | [**ASTER**](https://hentony.duckdns.org:3100) | Rede social com feed, perfis e coleções<br><sub>React, PHP, PostgreSQL</sub> | [abrir](https://github.com/tonyhento/aster) |
 | [**AFTERCODE**](https://hentony.duckdns.org:3300) | Experiência digital com um anel 3D<br><sub>JavaScript, Three.js, GSAP</sub> | [abrir](https://github.com/tonyhento/AFTERCODE-) |
@@ -43,4 +43,4 @@ JavaScript, PHP e PostgreSQL já sustentam projetos meus no ar. React e Python s
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tonyhento/tonyhento/animacao/corrida-escuro.svg"><img src="https://raw.githubusercontent.com/tonyhento/tonyhento/animacao/corrida-claro.svg" alt="Animação: um Hentony em pixel corre pelos commits dos últimos 12 meses, semana por semana." width="100%"></picture>
 
-Aberto a oportunidades. Quer conversar sobre um projeto? [Me chame no LinkedIn.](https://www.linkedin.com/in/hentony-almeida)
+Aberto a oportunidades. Quer conversar sobre um projeto? [Veja meu currículo](https://hentony.duckdns.org/curriculo.html) ou [me chame no LinkedIn.](https://www.linkedin.com/in/hentony-almeida)
