@@ -1,0 +1,37 @@
+# Redesenha a animação "Meu ano em commits" do perfil, todo dia.
+# Os desenhos vão para a branch "animacao", separada, para não mexer na main.
+name: Corrida dos commits
+
+on:
+  schedule:
+    - cron: '23 9 * * *' # 5h23 em Mato Grosso
+  workflow_dispatch: # botão "Run workflow"
+  push:
+    branches: [main]
+    paths: ['.github/corrida/**', '.github/workflows/corrida.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: corrida
+  cancel-in-progress: true
+
+jobs:
+  desenhar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Desenhar com os commits dos últimos 12 meses
+        run: python3 .github/corrida/corrida.py saida
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          USUARIO: ${{ github.repository_owner }}
+      - name: Enviar para a branch animacao
+        run: |
+          git switch --orphan animacao
+          mv saida/*.svg .
+          git add corrida-escuro.svg corrida-claro.svg
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Atualiza a corrida dos commits'
+          git push --force origin animacao

@@ -41,6 +41,6 @@ JavaScript, PHP e PostgreSQL já sustentam projetos meus no ar. React e Python s
 
 ## De volta com foco total
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/corrida-escuro.svg"><img src="assets/github/corrida-claro.svg" alt="Animação: um Hentony em pixel corre pelos commits do último ano, semana por semana." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tonyhento/tonyhento/animacao/corrida-escuro.svg"><img src="https://raw.githubusercontent.com/tonyhento/tonyhento/animacao/corrida-claro.svg" alt="Animação: um Hentony em pixel corre pelos commits dos últimos 12 meses, semana por semana." width="100%"></picture>
 
 Quer conversar sobre uma vaga ou um projeto? [Me chame no LinkedIn.](https://www.linkedin.com/in/hentony-almeida)
