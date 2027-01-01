@@ -57,7 +57,7 @@
     "sonora.alt": "SONORA home page",
     "sonora.t": "Node.js, Express, PostgreSQL, WebGL, Stripe (test)",
     "sonora.k": "Featured project, 2026",
-    "sonora.d": "Full stack audio store with catalog, cart, checkout and admin panel, in Portuguese and English. Stripe payments in test mode.",
+    "sonora.d": "Full stack concept eyewear store with catalog, cart, checkout and admin panel, in Portuguese and English. Stripe payments in test mode.",
     "btn.open": "Open project",
     "btn.code": "View code",
     "aster.alt": "ASTER home page",

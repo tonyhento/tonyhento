@@ -51,7 +51,7 @@
 ## 📁 Projetos em destaque
 
 ### SONORA®
-Loja virtual full stack de áudio, com catálogo, carrinho, checkout, painel administrativo e interface em português e inglês. O pagamento usa o Stripe em modo de teste.
+Loja virtual full stack de óculos conceituais, com catálogo, carrinho, checkout, painel administrativo e interface em português e inglês. O pagamento usa o Stripe em modo de teste.
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express_5-000000?style=flat-square&logo=express&logoColor=white)
